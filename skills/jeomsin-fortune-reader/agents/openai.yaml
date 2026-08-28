@@ -1,0 +1,4 @@
+interface:
+  display_name: "点神韩式四柱算命"
+  short_description: "韩国四柱命理解读、每日运势、感情事业财运与合盘分析"
+  default_prompt: "Use $jeomsin-fortune-reader to give me a structured Korean Saju reading from my verified Four Pillars chart."
