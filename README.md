@@ -7,7 +7,7 @@
 ## 目录
 
 ```text
-future-project-20260828-01/
+jeomsin-fortune-reader/
 ├── README.md
 └── skills/
     └── jeomsin-fortune-reader/
